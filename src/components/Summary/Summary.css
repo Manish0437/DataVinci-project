@@ -1,0 +1,53 @@
+.cert{
+    width: 70px;
+    height: 70px;
+    padding: 0px 20px;
+}
+
+.select-img {
+    width: 100px;
+    height: 100px;
+}
+
+
+.summary-container {
+    width: 45%;
+}
+
+
+@media screen and (max-width: 768px) {
+    .summary-container {
+        width: 75%;
+        margin-top: 20px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .payment-options-cont {
+        flex-direction: column;
+    }
+}
+
+
+/* .hover-info-cont {
+    position: relative;
+    z-index: 1;
+}
+
+.hover-info-cont:hover {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    background-image:url('/hover-image.png');
+    background-repeat: no-repeat;
+    z-index:2;
+    width: 200px;
+    height: 200px;
+} */
